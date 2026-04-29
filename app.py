@@ -8,7 +8,7 @@ def health():
 
 # In-memory database
 items = []
-
+# test CI GitHub Actions
 @app.route('/')
 def index():
     return render_template('index.html', items=items)
